@@ -1,6 +1,6 @@
 # Source Health Report
 
-Updated: 2026-12-16 15:52 CST
+Updated: 2026-12-17 07:19 CST
 Sources: 47 | OK: 44 | Failed: 3 | Max age: 45 days | Search: 斗罗大陆
 
 | Status | Key | Name | API | Classes | Items | Latest | Search | Success | Streak | 7-run Trend | Reason |
@@ -43,7 +43,7 @@ Sources: 47 | OK: 44 | Failed: 3 | Max age: 45 days | Search: 斗罗大陆
 | OK | wujinzy.me | 🎬无尽资源 | [api](https://api.wujinapi.me/api.php/provide/vod) | 63 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
 | OK | www.hongniuzy.com | 🎬红牛资源 | [api](https://www.hongniuzy2.com/api.php/provide/vod) | 44 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
 | OK | www.huyaapi.com | 🎬虎牙资源 | [api](https://www.huyaapi.com/api.php/provide/vod) | 44 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
-| OK | www.maoyanzy.com | 🎬猫眼资源 | [api](https://api.maoyanapi.top/api.php/provide/vod) | 53 | 30 | 2026-12-15 | unmatched | 100.0% | 0 | YYYYYYY | ok |
+| OK | www.maoyanzy.com | 🎬猫眼资源 | [api](https://api.maoyanapi.top/api.php/provide/vod) | 53 | 30 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
 | OK | www.moduzy.net | 🎬魔都资源 | [api](https://www.mdzyapi.com/api.php/provide/vod) | 42 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
 | OK | www.subozy.com | 🎬速播资源 | [api](https://subocaiji.com/api.php/provide/vod) | 44 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
 | OK | xinlangapi.com | 🎬新浪资源 | [api](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | 48 | 20 | 2026-12-16 | unmatched | 100.0% | 0 | YYYYYYY | ok |
